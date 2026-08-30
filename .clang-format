@@ -1,0 +1,11 @@
+# Google 风格 + 自定义缩进 4 空格（个人习惯）
+BasedOnStyle: Google
+
+# CUDA kernel 签名普遍较长，放宽到 100 列
+ColumnLimit: 100
+
+# 缩进改成 4 空格（Google 默认 2，按个人习惯覆盖）
+IndentWidth: 4
+ContinuationIndentWidth: 4
+TabWidth: 4
+UseTab: Never
